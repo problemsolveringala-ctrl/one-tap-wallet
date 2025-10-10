@@ -16,8 +16,8 @@ function App() {
   const [showCurrencySelector, setShowCurrencySelector] = useState(false);
 
   const userProfile = {
-    name: 'Sarah Johnson',
-    email: 'sarah.johnson@example.com',
+    name: 'Pravin Choudhary',
+    email: 'pravkc@yahoo.co.in',
     verified: true,
     kycStatus: 'verified',
     memberSince: 'January 2024'
